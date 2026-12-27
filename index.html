@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#505a35"><title>菲菲私厨 · 皇家菜单</title>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#505a35"><title>菲菲私厨 · 家的盛宴</title>
 <style>
 :root{color-scheme:light;--olive:#4f5733;--dark:#25271e;--cream:#f5f2e9;--soft:#e4e1ce;--ink:#303124}
 *{box-sizing:border-box}html,body{margin:0;min-height:100%;background:#e2e0d5;color:var(--dark);font-family:Arial,"PingFang SC","Microsoft YaHei",sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer;color:inherit}button:focus-visible,[tabindex]:focus-visible{outline:2px solid #7b8b4d;outline-offset:3px}
@@ -14,7 +14,7 @@
 .rule{display:none}
 .headline{position:absolute;top:45.3cqw;left:6.7cqw;width:32cqw;font-family:"Songti SC","STSong","Noto Serif CJK SC",Georgia,serif;color:#26281f;font-size:5.6cqw;line-height:1.14;letter-spacing:.014em;font-weight:650;margin:0;text-align:left}
 .headline small{display:block;font-size:3.05cqw;color:var(--olive);font-weight:400;line-height:1.27;letter-spacing:.04em;margin-top:1.2cqw;font-family:Georgia,"Songti SC",serif}
-.categories{position:absolute;top:65.1cqw;left:7.6cqw;width:25.8cqw;display:flex;flex-direction:column;gap:1.7cqw}
+.categories{position:absolute;top:45.3cqw;left:7.6cqw;width:25.8cqw;display:flex;flex-direction:column;gap:1.7cqw}
 .cat{display:flex;align-items:center;gap:2.1cqw;border:0;border-radius:.6cqw;background:none;text-align:left;padding:.2cqw .4cqw;min-height:6.25cqw;color:var(--olive)}
 .cat svg{width:4.9cqw;height:4.9cqw;flex-shrink:0;fill:none;stroke:currentColor;stroke-width:1.45;stroke-linecap:round;stroke-linejoin:round}
 .cat span{font-size:clamp(10px,1.8cqw,17px);color:var(--dark);line-height:1.15;font-weight:600}
@@ -22,7 +22,7 @@
 .cat.active{background:#77824e24;box-shadow:inset 2px 0 0 #6e7948}
 .ornament{position:absolute;top:105cqw;left:5.6cqw;width:27cqw;pointer-events:none;z-index:2;filter:drop-shadow(.7cqw 1.1cqw .7cqw #24291e3b)}
 .ornament img{display:block;width:100%;height:auto;object-fit:contain}
-.manage{position:absolute;top:145cqw;left:6.5cqw;width:27cqw;border:0;border-radius:1.7cqw;padding:2.1cqw .7cqw;background:#d6d7bf;color:#30372a;font-size:clamp(10px,2.05cqw,19px);line-height:1.2}
+.manage{position:static;min-height:6.25cqw;width:100%;display:flex;align-items:center;gap:2.1cqw;border:0;border-radius:0;padding:.2cqw .4cqw;background:transparent;color:var(--dark);text-align:left;font-size:clamp(10px,1.8cqw,17px);font-weight:600;line-height:1.2}.manage .plus{width:4.9cqw;flex-shrink:0;text-align:center;font-weight:400;font-size:4.1cqw;line-height:1;color:var(--olive)}
 .scroll{position:relative;padding-top:5.8cqw;padding-bottom:11cqw;min-height:177.7cqw}
 .dish{--plateX:37.0cqw;--copyX:76cqw;--garnishX:31.9cqw;position:relative;display:block;height:34.2cqw;cursor:pointer;outline:none}
 .dish:nth-child(4n+2){--plateX:44.4cqw;--copyX:80.3cqw;--garnishX:39cqw}
@@ -65,13 +65,14 @@ html,body{height:100%;overflow:hidden;overscroll-behavior:none}
 </style></head>
 <body><main class="menu" id="menu">
 <svg class="wave" id="wave" viewBox="0 0 1000 1777" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="olive" x1="0" x2="1" y1="0" y2=".8"><stop stop-color="#535e36"/><stop offset=".48" stop-color="#4d5831"/><stop offset="1" stop-color="#626a40"/></linearGradient><linearGradient id="paper" x1="0" x2=".8" y1="0" y2="1"><stop stop-color="#f6f3eb"/><stop offset="1" stop-color="#f0eee4"/></linearGradient><filter id="texture"><feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="3" stitchTiles="stitch"/></filter><pattern id="olivePaper" patternUnits="userSpaceOnUse" width="640" height="640"><image href="assets/olive-paper.webp" width="640" height="640" preserveAspectRatio="xMidYMid slice"/></pattern></defs><rect width="100%" height="100%" fill="url(#paper)"/><path id="right" fill="url(#olive)"/><path id="rightTexture" fill="url(#olivePaper)" opacity=".94"/><rect width="100%" height="100%" fill="#000" filter="url(#texture)" opacity=".075" style="mix-blend-mode:multiply"/></svg><img class="brush" src="assets/brush.webp" alt="" aria-hidden="true">
-<aside class="side"><button class="brand" id="all" aria-label="查看全部菜品"><img class="crest" src="assets/olive-crest.webp" alt="戴厨师帽的白色博美犬徽标"><h1>菲菲私厨</h1><span class="sub">皇家菜单</span></button><div class="rule">✦</div><h2 class="headline">家的盛宴<small>Royal Table</small></h2><nav class="categories" aria-label="菜品分类">
+<aside class="side"><button class="brand" id="all" aria-label="查看全部菜品"><img class="crest" src="assets/olive-crest.webp" alt="戴厨师帽的白色博美犬徽标"><h1>菲菲私厨</h1><span class="sub">家的盛宴</span></button><div class="rule">✦</div><nav class="categories" aria-label="菜品分类">
 <button class="cat" data-cat="主食"><svg viewBox="0 0 40 40"><path d="M4 20h32c-1 11-6 15-16 15S5 31 4 20Zm4 0c0-5 5-5 6-8s4-5 7-3 3 5 7 5 4 3 4 6M12 35h16M24 5l11-3M25 8l11-3"/></svg><span>主食<small>MAIN</small></span></button>
 <button class="cat" data-cat="甜品"><svg viewBox="0 0 40 40"><path d="M7 32h26M10 30V17l10-9 10 9v13M10 20c6-5 14 5 20 0M10 25h20M20 8V4m-2 0c0-3 4-3 4 0"/></svg><span>甜品<small>DESSERT</small></span></button>
 <button class="cat" data-cat="饮料"><svg viewBox="0 0 40 40"><path d="M7 13h23v11a9 9 0 0 1-9 9h-5a9 9 0 0 1-9-9Zm23 2h4a5 5 0 1 1-4 9M5 35h28M15 9c-3-4 4-4 1-8M22 9c-3-4 4-4 1-8"/></svg><span>饮料<small>DRINKS</small></span></button>
-<button class="cat" data-cat="糕点"><svg viewBox="0 0 40 40"><path d="M4 24c0-9 8-17 16-17s16 8 16 17c0 7-5 10-10 5l-6-5-6 5c-5 5-10 2-10-5Zm9-14 2 16m12-16-2 16M20 7v17"/></svg><span>糕点<small>PASTRY</small></span></button></nav>
+<button class="cat" data-cat="糕点"><svg viewBox="0 0 40 40"><path d="M4 24c0-9 8-17 16-17s16 8 16 17c0 7-5 10-10 5l-6-5-6 5c-5 5-10 2-10-5Zm9-14 2 16m12-16-2 16M20 7v17"/></svg><span>糕点<small>PASTRY</small></span></button>
+<button class="manage" id="add"><span class="plus" aria-hidden="true">＋</span><span>收录新菜</span></button></nav>
 <div class="ornament" aria-hidden="true"><img src="assets/kitchen-still-life.webp" alt=""></div>
-<button class="manage" id="add">＋ 收录新菜</button></aside><section class="scroll" id="list" aria-label="菜品列表" tabindex="0"></section><div class="scroll-hint">滑动菜单</div>
+</aside><section class="scroll" id="list" aria-label="菜品列表" tabindex="0"></section><div class="scroll-hint">滑动菜单</div>
 </main>
 <div id="modal" class="modal" hidden><section class="panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><header><h2 id="modalTitle"></h2><button class="close" id="close" aria-label="关闭">×</button></header><div id="modalBody"></div></section></div>
 <script>
